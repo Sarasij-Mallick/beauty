@@ -1,0 +1,503 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/shop.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Shop — Velvetique Beauty</title>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="header_content">
+          <div class="logo">
+            <a href="index.html"><p>Velvetique Beauty</p></a>
+          </div>
+          <ul class="nav_links">
+            <li><a href="shop.html" class="is-active">Shop</a></li>
+            <li><a href="#">Collections</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+
+          <ul class="social_links">
+            <li>
+              <a href="#" aria-label="Search products"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i></a>
+            </li>
+            <li>
+              <a href="#" aria-label="Account"><i class="fa-regular fa-user" aria-hidden="true"></i></a>
+            </li>
+            <li>
+              <a href="#" aria-label="Shopping bag"><i class="fa-solid fa-bag-shopping" aria-hidden="true"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main class="shop-page">
+      <section class="vb-shop-hero" aria-label="Shop collection header">
+        <div class="container">
+          <div class="vb-shop-hero-grid">
+            <div class="vb-shop-hero-copy">
+              <nav class="vb-breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <span aria-hidden="true">/</span>
+                <span>Shop</span>
+              </nav>
+              <div class="vb-eyebrow-row">
+                <span class="vb-eyebrow-line" aria-hidden="true"></span>
+                <span class="vb-eyebrow">Velvetique Collection</span>
+              </div>
+              <h1>Curated Beauty, Crafted for <em>Your Glow</em></h1>
+              <p class="vb-hero-lead">
+                Thoughtful skincare, makeup, and everyday rituals formulated with
+                clean, skin-loving ingredients for radiant confidence.
+              </p>
+              <ul class="vb-hero-stats" aria-label="Collection highlights">
+                <li>
+                  <strong>10+</strong>
+                  <span>Curated Essentials</span>
+                </li>
+                <li>
+                  <strong>4.7<i class="fa-solid fa-star" aria-hidden="true"></i></strong>
+                  <span>Customer Rating</span>
+                </li>
+                <li>
+                  <strong>100%</strong>
+                  <span>Clean &amp; Cruelty Free</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="vb-shop-hero-visual">
+              <div class="vb-hero-arch">
+                <img
+                  src="images/offer2.jpg"
+                  alt="Velvetique Beauty hydrating cream jar and essence dropper"
+                  loading="eager"
+                  decoding="async"
+                />
+              </div>
+
+              <div class="vb-hero-badge-top">
+                <i class="fa-solid fa-star" aria-hidden="true"></i>
+                <span>Top Rated Picks</span>
+              </div>
+
+              <a href="detail.html#serum" class="vb-hero-spotlight">
+                <img
+                  src="images/serum.jpg"
+                  alt="10% Niacinamide Face Serum"
+                  loading="eager"
+                  decoding="async"
+                />
+                <div>
+                  <span class="vb-spot-label">Featured</span>
+                  <strong>Niacinamide Serum</strong>
+                  <span class="vb-spot-price">$29.99</span>
+                </div>
+                <i class="fa-solid fa-arrow-right vb-spot-arrow" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <nav class="vb-quick-cats-bar" aria-label="Quick category filter">
+        <div class="container">
+          <div class="vb-cat-marquee" id="catMarquee">
+            <ul class="vb-quick-cats" id="catTrack" role="list">
+              <li><button type="button" class="vb-cat-pill is-active" data-pill="all">All</button></li>
+              <li><button type="button" class="vb-cat-pill" data-pill="badge" data-val="best">Best Sellers</button></li>
+              <li><button type="button" class="vb-cat-pill" data-pill="badge" data-val="new">New Arrivals</button></li>
+              <li><button type="button" class="vb-cat-pill" data-pill="category" data-val="skincare">Skincare</button></li>
+              <li><button type="button" class="vb-cat-pill" data-pill="category" data-val="makeup">Makeup</button></li>
+              <li><button type="button" class="vb-cat-pill" data-pill="category" data-val="haircare">Haircare</button></li>
+              <li><button type="button" class="vb-cat-pill" data-pill="category" data-val="bodycare">Bodycare</button></li>
+              <li><button type="button" class="vb-cat-pill" data-pill="category" data-val="suncare">Sun Care</button></li>
+              <li><button type="button" class="vb-cat-pill" data-pill="category" data-val="giftsets">Gift Sets</button></li>
+              <li><button type="button" class="vb-cat-pill" data-pill="price" data-val="30">Under $30</button></li>
+              <li><button type="button" class="vb-cat-pill" data-pill="rating" data-val="4.5">Top Rated</button></li>
+              <li><button type="button" class="vb-cat-pill" data-pill="skin" data-val="oily">Oily Skin</button></li>
+              <li><button type="button" class="vb-cat-pill" data-pill="skin" data-val="dry">Dry Skin</button></li>
+              <li><button type="button" class="vb-cat-pill" data-pill="skin" data-val="sensitive">Sensitive Skin</button></li>
+              <li><button type="button" class="vb-cat-pill" data-pill="skin" data-val="normal">Normal Skin</button></li>
+              <li><button type="button" class="vb-cat-pill" data-pill="stock" data-val="true">In Stock</button></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <section class="vb-shop-section" aria-label="Shop products and filters">
+        <div class="container">
+          <div class="vb-shop-layout">
+            <aside class="vb-shop-sidebar" aria-label="Product filters">
+              <div class="vb-filter-head">
+                <h2><i class="fa-solid fa-sliders" aria-hidden="true"></i> Filters</h2>
+                <button type="button" class="vb-reset-link" id="resetFiltersBtn">Reset All</button>
+              </div>
+
+              <div class="vb-filter-group">
+                <h3 class="vb-filter-title">Category</h3>
+                <ul class="vb-filter-list">
+                  <li>
+                    <label class="vb-filter-option">
+                      <span class="vb-filter-label">
+                        <input type="radio" name="categoryFilter" value="all" checked />
+                        <span>All Products</span>
+                      </span>
+                      <span class="vb-filter-count" data-count-for="all">10</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="vb-filter-option">
+                      <span class="vb-filter-label">
+                        <input type="radio" name="categoryFilter" value="skincare" />
+                        <span>Skincare</span>
+                      </span>
+                      <span class="vb-filter-count" data-count-for="skincare">4</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="vb-filter-option">
+                      <span class="vb-filter-label">
+                        <input type="radio" name="categoryFilter" value="makeup" />
+                        <span>Makeup</span>
+                      </span>
+                      <span class="vb-filter-count" data-count-for="makeup">2</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="vb-filter-option">
+                      <span class="vb-filter-label">
+                        <input type="radio" name="categoryFilter" value="haircare" />
+                        <span>Haircare</span>
+                      </span>
+                      <span class="vb-filter-count" data-count-for="haircare">1</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="vb-filter-option">
+                      <span class="vb-filter-label">
+                        <input type="radio" name="categoryFilter" value="bodycare" />
+                        <span>Bodycare</span>
+                      </span>
+                      <span class="vb-filter-count" data-count-for="bodycare">1</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="vb-filter-option">
+                      <span class="vb-filter-label">
+                        <input type="radio" name="categoryFilter" value="suncare" />
+                        <span>Sun Care</span>
+                      </span>
+                      <span class="vb-filter-count" data-count-for="suncare">1</span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="vb-filter-option">
+                      <span class="vb-filter-label">
+                        <input type="radio" name="categoryFilter" value="giftsets" />
+                        <span>Gift Sets</span>
+                      </span>
+                      <span class="vb-filter-count" data-count-for="giftsets">1</span>
+                    </label>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="vb-filter-group">
+                <h3 class="vb-filter-title">Max Price</h3>
+                <div class="vb-price-meta">
+                  <span>$10</span>
+                  <span class="vb-price-value" id="priceValue">Up to $60</span>
+                  <span>$60</span>
+                </div>
+                <input
+                  type="range"
+                  class="vb-range"
+                  id="priceRange"
+                  min="10"
+                  max="60"
+                  step="1"
+                  value="60"
+                  aria-label="Maximum price"
+                />
+              </div>
+
+              <div class="vb-filter-group">
+                <h3 class="vb-filter-title">Skin Type</h3>
+                <ul class="vb-filter-list">
+                  <li>
+                    <label class="vb-filter-option">
+                      <span class="vb-filter-label">
+                        <input type="checkbox" name="skinFilter" value="oily" />
+                        <span>Oily Skin</span>
+                      </span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="vb-filter-option">
+                      <span class="vb-filter-label">
+                        <input type="checkbox" name="skinFilter" value="dry" />
+                        <span>Dry Skin</span>
+                      </span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="vb-filter-option">
+                      <span class="vb-filter-label">
+                        <input type="checkbox" name="skinFilter" value="sensitive" />
+                        <span>Sensitive Skin</span>
+                      </span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="vb-filter-option">
+                      <span class="vb-filter-label">
+                        <input type="checkbox" name="skinFilter" value="normal" />
+                        <span>Normal Skin</span>
+                      </span>
+                    </label>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="vb-filter-group">
+                <h3 class="vb-filter-title">Rating</h3>
+                <ul class="vb-filter-list">
+                  <li>
+                    <label class="vb-filter-option">
+                      <span class="vb-filter-label">
+                        <input type="radio" name="ratingFilter" value="0" checked />
+                        <span>All Ratings</span>
+                      </span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="vb-filter-option">
+                      <span class="vb-filter-label">
+                        <input type="radio" name="ratingFilter" value="4.5" />
+                        <span class="vb-stars-inline">
+                          <i class="fa-solid fa-star" aria-hidden="true"></i>
+                          <i class="fa-solid fa-star" aria-hidden="true"></i>
+                          <i class="fa-solid fa-star" aria-hidden="true"></i>
+                          <i class="fa-solid fa-star" aria-hidden="true"></i>
+                          <i class="fa-solid fa-star-half-stroke" aria-hidden="true"></i>
+                        </span>
+                        <span>4.5+</span>
+                      </span>
+                    </label>
+                  </li>
+                  <li>
+                    <label class="vb-filter-option">
+                      <span class="vb-filter-label">
+                        <input type="radio" name="ratingFilter" value="4" />
+                        <span class="vb-stars-inline">
+                          <i class="fa-solid fa-star" aria-hidden="true"></i>
+                          <i class="fa-solid fa-star" aria-hidden="true"></i>
+                          <i class="fa-solid fa-star" aria-hidden="true"></i>
+                          <i class="fa-solid fa-star" aria-hidden="true"></i>
+                        </span>
+                        <span>4.0+</span>
+                      </span>
+                    </label>
+                  </li>
+                </ul>
+              </div>
+
+              <div class="vb-filter-group">
+                <h3 class="vb-filter-title">Availability</h3>
+                <label class="vb-toggle-row">
+                  <span>In Stock Only</span>
+                  <input type="checkbox" id="inStockOnly" />
+                </label>
+              </div>
+            </aside>
+
+            <div class="vb-shop-main">
+              <div class="vb-shop-toolbar">
+                <p class="vb-result-count" id="resultCount">
+                  Showing <strong>10</strong> of <strong>10</strong> products
+                </p>
+
+                <form class="vb-amz-search" id="shopSearchForm" role="search">
+                  <select id="searchCategory" class="vb-amz-cat" aria-label="Search category">
+                    <option value="all">All</option>
+                    <option value="skincare">Skincare</option>
+                    <option value="makeup">Makeup</option>
+                    <option value="haircare">Haircare</option>
+                    <option value="bodycare">Bodycare</option>
+                    <option value="suncare">Sun Care</option>
+                    <option value="giftsets">Gift Sets</option>
+                  </select>
+                  <input
+                    type="text"
+                    id="shopSearch"
+                    class="vb-amz-input"
+                    placeholder="Search products..."
+                    aria-label="Search products"
+                  />
+                  <button type="button" class="vb-amz-clear" id="shopSearchClear" aria-label="Clear search" hidden>
+                    <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                  </button>
+                  <button type="submit" class="vb-amz-submit" aria-label="Search">
+                    <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+                  </button>
+                </form>
+
+                <div class="vb-toolbar-right">
+                  <div class="vb-sort-wrap">
+                    <label for="shopSort">Sort by:</label>
+                    <select id="shopSort" class="vb-sort-select">
+                      <option value="featured">Featured</option>
+                      <option value="price-asc">Price: Low to High</option>
+                      <option value="price-desc">Price: High to Low</option>
+                      <option value="name-asc">Name: A to Z</option>
+                      <option value="rating-desc">Top Rated</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              <div class="vb-active-filters" id="activeFilters" hidden></div>
+
+              <div class="vb-shop-grid" id="shopGrid"></div>
+
+              <div class="vb-shop-empty" id="shopEmpty" hidden>
+                <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+                <h3>No products matched your filters</h3>
+                <p>Try adjusting your price range, skin type, or search keyword.</p>
+                <button type="button" id="emptyResetBtn">Reset All Filters</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="footer_strip">
+        <div class="container">
+          <div class="ctmr_k_info">
+            <div class="coustomer_care">
+              <div class="care_logo"><i class="fa-solid fa-truck-fast" aria-hidden="true"></i></div>
+              <div class="care_cnt">
+                <h4>FREE SHIPPING</h4>
+                <p>On orders over 2999</p>
+              </div>
+            </div>
+
+            <div class="coustomer_care">
+              <div class="care_logo"><i class="fa-solid fa-recycle" aria-hidden="true"></i></div>
+              <div class="care_cnt">
+                <h4>EASY RETURNS</h4>
+                <p>15 days return policy</p>
+              </div>
+            </div>
+
+            <div class="coustomer_care">
+              <div class="care_logo"><i class="fa-solid fa-shield-halved" aria-hidden="true"></i></div>
+              <div class="care_cnt">
+                <h4>SECURE PAYMENT</h4>
+                <p>100% secure checkout</p>
+              </div>
+            </div>
+
+            <div class="coustomer_care">
+              <div class="care_logo"><i class="fa-solid fa-headset" aria-hidden="true"></i></div>
+              <div class="care_cnt">
+                <h4>24/7 SUPPORT</h4>
+                <p>We're here to help</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer_cnt">
+          <div class="footer_cards">
+            <div class="footer_logo">
+              <p>Velvetique Beauty</p>
+            </div>
+            <p>
+              Thoughtful beauty for <br />
+              every skin, every day.
+            </p>
+            <ul class="icons">
+              <li><a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a></li>
+              <li><a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a></li>
+              <li><a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a></li>
+              <li><a href="#" aria-label="Pinterest"><i class="fa-brands fa-pinterest" aria-hidden="true"></i></a></li>
+            </ul>
+          </div>
+          <div class="footer_menu">
+            <div class="footer_heading">
+              <h4>QUICK LINKS</h4>
+            </div>
+            <ul>
+              <li><a href="shop.html">Shop</a></li>
+              <li><a href="#">Collections</a></li>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer_menu">
+            <div class="footer_heading">
+              <h4>CUSTOMER CARE</h4>
+            </div>
+            <ul>
+              <li><a href="#">Track Your Order</a></li>
+              <li><a href="#">Shipping Policy</a></li>
+              <li><a href="#">Return &amp; Refund</a></li>
+              <li><a href="#">Terms &amp; Conditions</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">FAQs</a></li>
+            </ul>
+          </div>
+          <div class="footer_newsletter">
+            <div class="footer_heading">
+              <h4>NEWSLETTER</h4>
+            </div>
+            <p>
+              Subscribe to get special offers, <br />
+              beauty tips and more.
+            </p>
+
+            <div class="form">
+              <form action="#">
+                <input
+                  type="email"
+                  placeholder="Enter your email address"
+                  required
+                />
+                <button type="submit">SUBSCRIBE</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/search.js" defer></script>
+    <script src="js/scroll.js" defer></script>
+    <script src="js/shop.js" defer></script>
+  </body>
+</html>

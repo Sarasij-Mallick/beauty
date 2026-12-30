@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/detail.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+      integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <title>Velvetique Beauty/shop/detail</title>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <div class="header_content">
+          <div class="logo">
+            <a href="index.html"><p>Velvetique Beauty</p></a>
+          </div>
+          <ul class="nav_links">
+            <li><a href="shop.html">Shop</a></li>
+            <li><a href="#">Collections</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Blog</a></li>
+          </ul>
+
+          <ul class="social_links">
+            <li>
+              <a href="#"><i class="fa-solid fa-magnifying-glass"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="fa-regular fa-user"></i></a>
+            </li>
+            <li>
+              <a href="#"><i class="fa-solid fa-bag-shopping"></i></a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </header>
+
+    <main class="detail-page">
+      <article class="vb-product-view" id="productView" data-product-id="facewash">
+        <div class="vb-breadcrumb-bar">
+          <div class="container">
+            <div class="vb-breadcrumb-inner">
+              <nav class="vb-breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fa-solid fa-chevron-right vb-sep" aria-hidden="true"></i>
+                <a href="shop.html">Shop</a>
+                <i class="fa-solid fa-chevron-right vb-sep" aria-hidden="true"></i>
+                <span class="vb-crumb-category">SKINCARE</span>
+                <i class="fa-solid fa-chevron-right vb-sep" aria-hidden="true"></i>
+                <span class="vb-current">Face Wash</span>
+              </nav>
+            </div>
+          </div>
+        </div>
+
+        <section class="vb-product-section">
+          <div class="container">
+            <div class="vb-product-grid">
+              <div class="vb-gallery">
+                <div class="vb-stage" id="productStage">
+                  <span class="vb-badge">BEST SELLER</span>
+                  <button type="button" class="vb-zoom-btn" id="zoomBtn" aria-label="Zoom Face Wash image">
+                    <i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i>
+                  </button>
+                  <button type="button" class="vb-stage-click" id="stageClick" aria-label="Open enlarged Face Wash image">
+                    <img class="vb-stage-img" src="images/facewash.jpg" alt="Face Wash — Oil Control Face Wash with Salicylic Acid" fetchpriority="high" decoding="async" />
+                  </button>
+                </div>
+
+                <div class="vb-thumbs" role="group" aria-label="Face Wash image views">
+                  <button type="button" class="vb-thumb is-active" data-view="studio">
+                    <span class="vb-thumb-frame"><img src="images/facewash.jpg" alt="Face Wash Studio View" loading="lazy" decoding="async" /></span>
+                    <span>Studio View</span>
+                  </button>
+                  <button type="button" class="vb-thumb" data-view="closeup">
+                    <span class="vb-thumb-frame is-closeup"><img src="images/facewash.jpg" alt="Face Wash Close-Up" loading="lazy" decoding="async" /></span>
+                    <span>Close-Up</span>
+                  </button>
+                  <button type="button" class="vb-thumb" data-view="blush">
+                    <span class="vb-thumb-frame is-blush"><img src="images/facewash.jpg" alt="Face Wash Blush Frame" loading="lazy" decoding="async" /></span>
+                    <span>Blush Frame</span>
+                  </button>
+                </div>
+
+                <div class="vb-lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged product image">
+                  <div class="vb-lightbox-bg" id="lightboxBg"></div>
+                  <div class="vb-lightbox-inner">
+                    <button type="button" class="vb-lightbox-close" id="lightboxClose" aria-label="Close enlarged view">
+                      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+                    </button>
+                    <img src="images/facewash.jpg" alt="Face Wash — Oil Control Face Wash with Salicylic Acid" loading="lazy" decoding="async" />
+                    <div class="vb-lightbox-caption">Face Wash — Oil Control Face Wash with Salicylic Acid</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="vb-info">
+                <div class="vb-meta-row">
+                  <span class="vb-category-pill">SKINCARE</span>
+                  <span class="vb-stock-pill"><span class="vb-stock-dot" aria-hidden="true"></span>In Stock</span>
+                </div>
+                <h1 class="vb-title">Face Wash</h1>
+                <p class="vb-subtitle">Oil Control Face Wash with Salicylic Acid</p>
+                <div class="vb-price-row">
+                  <span class="vb-price">$29.99</span>
+                </div>
+                <hr class="vb-divider" />
+                <p class="vb-short-desc">
+                  A refreshing daily gel cleanser formulated with salicylic acid to lift away excess oil, impurities, and buildup while leaving skin feeling clean, balanced, and comfortable.
+                </p>
+                <div class="vb-option-group">
+                  <div class="vb-option-label">Size</div>
+                  <div class="vb-chip">100 ml / 3.4 fl. oz.</div>
+                </div>
+                <div class="vb-purchase-row">
+                  <button type="button" class="vb-add-btn" id="addToCartBtn" aria-label="Add Face Wash to cart" title="Add to cart">
+                    <i class="fa-solid fa-cart-shopping" aria-hidden="true"></i>
+                  </button>
+                  <div class="vb-qty" id="qtyBox" aria-label="Quantity selector" hidden>
+                    <button type="button" class="vb-qty-btn" id="qtyMinus" aria-label="Decrease quantity">
+                      <i class="fa-solid fa-minus" aria-hidden="true"></i>
+                    </button>
+                    <input class="vb-qty-input" id="qtyInput" type="number" min="0" max="20" value="1" aria-label="Quantity" />
+                    <button type="button" class="vb-qty-btn" id="qtyPlus" aria-label="Increase quantity">
+                      <i class="fa-solid fa-plus" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                  <button type="button" class="vb-buy-now-btn" id="buyNowBtn">BUY NOW</button>
+                  <button type="button" class="vb-wish-btn" id="wishBtn" aria-pressed="false" aria-label="Save Face Wash to wishlist">
+                    <i class="fa-regular fa-heart" aria-hidden="true"></i>
+                  </button>
+                </div>
+                <ul class="vb-promises">
+                  <li class="vb-promise"><i class="fa-solid fa-leaf" aria-hidden="true"></i><div><h4>Clean Ingredients</h4><p>Safe &amp; toxin-free</p></div></li>
+                  <li class="vb-promise"><i class="fa-solid fa-flask" aria-hidden="true"></i><div><h4>Clinically Proven</h4><p>Dermatologically tested</p></div></li>
+                  <li class="vb-promise"><i class="fa-solid fa-frog" aria-hidden="true"></i><div><h4>Cruelty Free</h4><p>We never test on animals</p></div></li>
+                  <li class="vb-promise"><i class="fa-solid fa-earth-europe" aria-hidden="true"></i><div><h4>Sustainable Beauty</h4><p>Good for you &amp; the planet</p></div></li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="vb-tabs-section" aria-label="Face Wash details">
+          <div class="container">
+            <div class="vb-tabs-card">
+              <div class="vb-tablist" role="tablist">
+                <button type="button" class="vb-tab is-active" data-tab="desc" role="tab" aria-selected="true">Description</button>
+                <button type="button" class="vb-tab" data-tab="ing" role="tab" aria-selected="false">Key Ingredients</button>
+                <button type="button" class="vb-tab" data-tab="use" role="tab" aria-selected="false">How to Use</button>
+              </div>
+
+              <div class="vb-panel is-active" data-panel="desc" role="tabpanel">
+                <div class="vb-desc-grid">
+                  <div>
+                    <h3 id="aboutTitle">About Face Wash</h3>
+                    <p id="aboutText">Designed as the essential first step in your daily skincare routine, this Oil Control Face Wash with Salicylic Acid gently clarifies pores without stripping essential moisture. Its lightweight, clean formula pairs everyday oil control with a calm, hydrated finish suitable for regular morning and evening cleansing.</p>
+                    <ul class="vb-highlights">
+                      <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Helps remove excess surface oil, dirt, and daily impurities</span></li>
+                      <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Salicylic acid supports clearer-looking, refined pores</span></li>
+                      <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Gentle gel lather leaves skin feeling fresh and balanced</span></li>
+                      <li><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span>Clean, dermatologist-tested and cruelty-free formula</span></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3>Specifications</h3>
+                    <table class="vb-spec-table">
+                      <tbody>
+                        <tr><th>Formula</th><td>Oil Control Face Wash with Salicylic Acid</td></tr>
+                        <tr><th>Category</th><td>Skincare</td></tr>
+                        <tr><th>Pack Size</th><td>100 ml / 3.4 fl. oz.</td></tr>
+                        <tr><th>Texture</th><td>Lightweight Gel Cleanser</td></tr>
+                      </tbody>
+                    </table>
+                  </div>
+                </div>
+              </div>
+
+              <div class="vb-panel" data-panel="ing" role="tabpanel">
+                <h3>Thoughtful, Clean Formulation</h3>
+                <p id="ingSubtitle">Key highlights crafted for Oil Control Face Wash with Salicylic Acid.</p>
+                <ul class="vb-ing-grid">
+                  <li class="vb-ing-card"><h4>Salicylic Acid</h4><p>A gentle oil-soluble exfoliant that helps unclog pores and control excess shine.</p></li>
+                  <li class="vb-ing-card"><h4>Soothing Hydrators</h4><p>Help maintain skin comfort during cleansing so your face feels soft, never tight.</p></li>
+                  <li class="vb-ing-card"><h4>Mild Plant-Derived Surfactants</h4><p>Create a soft, effective lather that clears impurities without harshness.</p></li>
+                  <li class="vb-ing-card"><h4>Botanical Extracts</h4><p>Complement clean daily care to keep skin looking refreshed and calm.</p></li>
+                </ul>
+                <div class="vb-free-from"><i class="fa-solid fa-leaf" aria-hidden="true"></i><span>Clean Ingredients — Safe &amp; toxin-free, cruelty free, and dermatologically tested.</span></div>
+              </div>
+
+              <div class="vb-panel" data-panel="use" role="tabpanel">
+                <h3>How to Use</h3>
+                <ul class="vb-steps-grid">
+                  <li class="vb-step-card"><span class="vb-step-num">01</span><h4>Dampen Skin</h4><p>Splash your face with lukewarm water to prepare your skin for cleansing.</p></li>
+                  <li class="vb-step-card"><span class="vb-step-num">02</span><h4>Lather &amp; Massage</h4><p>Work a small amount into a gentle lather and massage across your face in circular motions, avoiding the eye area.</p></li>
+                  <li class="vb-step-card"><span class="vb-step-num">03</span><h4>Rinse &amp; Follow</h4><p>Rinse thoroughly and pat dry with a clean towel. Follow with Serum and Moisturizer.</p></li>
+                </ul>
+                <div class="vb-tip-box"><strong>Tip:</strong> Use morning and evening, and finish your daytime routine with sun care protection.</div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="vb-related-section" aria-label="You may also like">
+          <div class="container">
+            <div class="vb-related-head">
+              <h2>YOU MAY ALSO LIKE</h2>
+            </div>
+            <ul class="vb-related-grid">
+              <li class="vb-rel-card">
+                <a class="vb-rel-link" href="#serum">
+                  <div class="vb-rel-img"><img src="images/serum.jpg" alt="Serum" loading="lazy" decoding="async" /></div>
+                  <span class="vb-rel-cat">SKINCARE</span>
+                  <h4>Serum</h4>
+                  <p>10% Niacinamide Face Serum</p>
+                  <span class="vb-rel-price">$29.99</span>
+                </a>
+                <a class="vb-rel-view" href="#serum">VIEW DETAILS</a>
+              </li>
+              <li class="vb-rel-card">
+                <a class="vb-rel-link" href="#moisturizer">
+                  <div class="vb-rel-img"><img src="images/moisturizer.jpg" alt="Moisturizer" loading="lazy" decoding="async" /></div>
+                  <span class="vb-rel-cat">SKINCARE</span>
+                  <h4>Moisturizer</h4>
+                  <p>Hydra Intense Gel Moisturizer</p>
+                  <span class="vb-rel-price">$29.99</span>
+                </a>
+                <a class="vb-rel-view" href="#moisturizer">VIEW DETAILS</a>
+              </li>
+              <li class="vb-rel-card">
+                <a class="vb-rel-link" href="#lipstick">
+                  <div class="vb-rel-img"><img src="images/lipstick.jpg" alt="Lipstick" loading="lazy" decoding="async" /></div>
+                  <span class="vb-rel-cat">MAKEUP</span>
+                  <h4>Lipstick</h4>
+                  <p>Velvet Matte Lipstick</p>
+                  <span class="vb-rel-price">$29.99</span>
+                </a>
+                <a class="vb-rel-view" href="#lipstick">VIEW DETAILS</a>
+              </li>
+            </ul>
+          </div>
+        </section>
+      </article>
+
+      <section class="vb-care-strip" aria-label="Store benefits">
+        <div class="container">
+          <ul class="vb-care-grid">
+            <li class="vb-care-item">
+              <i class="fa-solid fa-truck-fast" aria-hidden="true"></i>
+              <div>
+                <h4>FREE SHIPPING</h4>
+                <p>On orders over 2999</p>
+              </div>
+            </li>
+            <li class="vb-care-item">
+              <i class="fa-solid fa-recycle" aria-hidden="true"></i>
+              <div>
+                <h4>EASY RETURNS</h4>
+                <p>15 days return policy</p>
+              </div>
+            </li>
+            <li class="vb-care-item">
+              <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+              <div>
+                <h4>SECURE PAYMENT</h4>
+                <p>100% secure checkout</p>
+              </div>
+            </li>
+            <li class="vb-care-item">
+              <i class="fa-solid fa-headset" aria-hidden="true"></i>
+              <div>
+                <h4>24/7 SUPPORT</h4>
+                <p>We're here to help</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <div class="footer_cnt">
+          <div class="footer_cards">
+            <div class="footer_logo">
+              <h1>Velvetique Beauty</h1>
+            </div>
+            <p>
+              Thoughtful beauty for <br />
+              every skin, every day.
+            </p>
+            <ul class="icons">
+              <li><a href=""><i class="fa-brands fa-facebook-f"></i></a></li>
+              <li><a href=""><i class="fa-brands fa-instagram"></i></a></li>
+              <li><a href=""><i class="fa-brands fa-youtube"></i></a></li>
+              <li><a href=""><i class="fa-brands fa-pinterest"></i></a></li>
+            </ul>
+          </div>
+          <div class="footer_menu">
+            <div class="footer_heading">
+              <h4>QUICK LINKS</h4>
+            </div>
+            <ul>
+              <li><a href="shop.html">Shop</a></li>
+              <li><a href="">Collections</a></li>
+              <li><a href="">About Us</a></li>
+              <li><a href="">Blog</a></li>
+              <li><a href="">Contact Us</a></li>
+            </ul>
+          </div>
+          <div class="footer_menu">
+            <div class="footer_heading">
+              <h4>CUSTOMER CARE</h4>
+            </div>
+            <ul>
+              <li><a href="">Track Your Order</a></li>
+              <li><a href="">Shopping Policy</a></li>
+              <li><a href="">Return & Refund</a></li>
+              <li><a href="">About Us</a></li>
+              <li><a href="">Terms & Conditions</a></li>
+              <li><a href="">Privacy & Policy</a></li>
+              <li><a href="">FAQs</a></li>
+            </ul>
+          </div>
+          <div class="footer_newsletter">
+            <div class="footer_heading">
+              <h4>NEWSLETTER</h4>
+            </div>
+            <p>
+              Subscribe to get special offers, <br />
+              beauty tips and more.
+            </p>
+
+            <div class="form">
+              <form action="">
+                <input
+                  type="text"
+                  placeholder="Enter your email address"
+                  required
+                />
+                <button type="submit">SUBSCRIBE</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/search.js" defer></script>
+    <script src="js/scroll.js" defer></script>
+    <script src="js/detail.js" defer></script>
+  </body>
+</html>

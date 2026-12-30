@@ -1,0 +1,33 @@
+:root {
+  --primary-font-family: "Playfair Display", serif;
+  --secondary-font-family: "Poppins", sans-serif;
+
+  /* Primary Colors */
+  --primary-color: #b48688;
+  --secondary-color: #6e3a53;
+  --accent-color: #aa6d74;
+
+  /* Background Colors */
+  --bg-primary: #fbfbfb;
+  --bg-secondary: #f5eded;
+  --bg-blush: #edd9d1;
+  --bg-cream: #dfd5d0;
+
+  /* Text Colors */
+  --text-primary: #9b686a;
+  --text-secondary: #856c64;
+  --text-light: #ffffff;
+
+  /* Border Colors */
+  --border-color: #d9bdb7;
+
+  /* Button Colors */
+  --btn-primary: #aa6d74;
+  --btn-hover: #64354c;
+
+  /* Footer Colors */
+  --footer-bg: #542b3f;
+  --footer-text: #f5eded;
+
+ 
+}

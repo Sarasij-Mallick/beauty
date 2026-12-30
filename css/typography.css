@@ -1,0 +1,8 @@
+/* Typography helper classes */
+.font-display {
+  font-family: var(--primary-font-family);
+}
+
+.font-body {
+  font-family: var(--secondary-font-family);
+}
